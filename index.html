@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Astral Whisper offers a free daily zodiac horoscope and a one-card tarot reflection. Find a little inspiration among the stars.">
+<title>Astral Whisper | Daily Horoscope & Tarot</title>
+<style>
+:root{--night:#0b1427;--panel:#14213a;--gold:#d9b875;--cream:#f6edd9;--muted:#c0c5d0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#253553 0%,#0b1427 65%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh}body:before{content:'✦  ·  ✧   ·   ✦   ·   ✧   ·   ✦';position:absolute;top:80px;left:0;width:100%;text-align:center;color:#d9b87555;letter-spacing:22px;pointer-events:none}header{text-align:center;padding:28px 20px 52px}h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:400;letter-spacing:.06em;color:var(--gold);margin:0}header p{color:var(--muted);letter-spacing:.13em;font-size:.9rem;margin:18px 0}.moon{font-size:4rem;color:var(--gold);margin-bottom:22px}nav{display:flex;justify-content:center;gap:24px;margin:22px auto 0}a{color:var(--gold)}nav a{text-decoration:none;border-bottom:1px solid #d9b87570;padding-bottom:4px}main{max-width:1000px;margin:auto;padding:0 18px 70px}section{background:#14213ad9;border:1px solid #bfa66c66;border-radius:20px;padding:32px 24px;margin:24px 0;box-shadow:0 16px 35px #0003}h2{color:var(--gold);text-align:center;font-weight:400;font-size:2rem;margin:4px 0 12px}section>p{text-align:center;color:var(--muted);line-height:1.6}.signs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.sign,.card{background:#1b2a45;border:1px solid #a58b5880;color:var(--cream);border-radius:12px;cursor:pointer;transition:transform .15s,border-color .15s;font-family:inherit}.sign:hover,.card:hover,.sign:focus-visible,.card:focus-visible{transform:translateY(-3px);border-color:var(--gold);outline:none}.sign{padding:17px 5px;font-size:1rem}.sign span{display:block;font-size:1.8rem;color:var(--gold);margin-bottom:6px}.cards{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:30px 0}.card{width:145px;height:205px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(145deg,#23395c,#101c32);border:2px solid var(--gold);font-size:1.1rem}.card span{font-size:3rem;color:var(--gold)}.reading{display:none;margin-top:25px;padding:24px;border-radius:12px;background:#0c172c;border:1px solid #9d8555;text-align:center;line-height:1.8}.reading.show{display:block}.reading h3{color:var(--gold);font-size:1.5rem;font-weight:normal;margin:0 0 10px}.reading p{margin:10px 0}.disclaimer{font-size:.84rem;color:var(--muted);text-align:center;margin:32px auto;max-width:740px;line-height:1.7}footer{text-align:center;color:var(--muted);border-top:1px solid #d9b87544;padding:30px 16px;font-size:.85rem}@media(max-width:650px){header{padding-top:20px}.signs{grid-template-columns:repeat(3,1fr);gap:8px}.sign{font-size:.85rem;padding:14px 3px}.sign span{font-size:1.5rem}.card{width:29%;min-width:90px;height:160px}.card span{font-size:2.4rem}section{padding:26px 14px}nav{gap:16px}}
+.hero-art{display:block;width:min(100%,1080px);height:auto;margin:0 auto 28px;border:1px solid #ae8a4d;border-radius:14px;box-shadow:0 16px 50px #0008} .hero-caption{font-size:.75rem;color:#b7a47c;letter-spacing:.12em} .skip-link{position:absolute;left:-9999px}.skip-link:focus{left:12px;top:12px;background:#fff;color:#000;padding:8px;z-index:9}</style>
+</head>
+<body>
+<a class="skip-link" href="#horoscope">Skip to readings</a>
+<header><img class="hero-art" src="zodiac-hero.png" alt="Antique golden zodiac wheel against a midnight-blue celestial sky with moon, planets and an armillary sphere" width="1648" height="928" loading="eager"><div class="moon" aria-hidden="true">☾ ✧</div><h1>Astral Whisper</h1><p>WHERE THE STARS SPEAK TO YOU</p><nav><a href="#horoscope">Horoscope</a><a href="#tarot">Tarot</a></nav></header>
+<main>
+<section id="horoscope"><h2>✦ Your Daily Horoscope ✦</h2><p>Choose your zodiac sign for a moment of celestial inspiration.</p><div class="signs" id="signs"></div><div class="reading" id="horoscope-result" aria-live="polite"></div></section>
+<section id="tarot"><h2>☾ Your Daily Tarot ☽</h2><p>Take a quiet breath, then choose one card. What might today invite you to notice?</p><div class="cards"><button class="card" data-card="0"><span>✧</span>Card One</button><button class="card" data-card="1"><span>☽</span>Card Two</button><button class="card" data-card="2"><span>✦</span>Card Three</button></div><div class="reading" id="tarot-result" aria-live="polite"></div></section>
+<p class="disclaimer">Astral Whisper is created for entertainment and personal reflection. Readings are not predictions of certain events and are not a substitute for professional financial, medical, or legal advice.</p>
+</main><footer>© <span id="year"></span> Astral Whisper · Follow your curiosity, not a fixed fate.</footer>
+<script>
+const signs=[['♈','Aries'],['♉','Taurus'],['♊','Gemini'],['♋','Cancer'],['♌','Leo'],['♍','Virgo'],['♎','Libra'],['♏','Scorpio'],['♐','Sagittarius'],['♑','Capricorn'],['♒','Aquarius'],['♓','Pisces']];
+const messages=[
+'Today favors a small, courageous beginning. You do not need the entire map to take one thoughtful step.',
+'Give yourself room to move slowly. Something ordinary may become meaningful when you pay closer attention.',
+'A conversation could open a fresh perspective. Ask a sincere question and listen beyond the first answer.',
+'Your energy is valuable. Choose one commitment that deserves your full attention, and release the rest for now.',
+'Creativity grows when you allow imperfection. Try the idea that has been quietly waiting in the background.',
+'An honest pause may reveal what is important. Make space for rest before making your next decision.',
+'Connection begins with clarity. Speak kindly about what you need, and be curious about what others need too.',
+'A familiar situation may look different today. Notice what has changed before deciding how to respond.',
+'Your curiosity is a compass, not a deadline. Explore a new thought without needing an immediate outcome.',
+'Steady effort deserves recognition. Celebrate one small thing you have already built or learned.',
+'An unexpected idea may be worth writing down. Let it develop before asking whether it is practical.',
+'Tenderness can be a quiet strength. Offer yourself the same patience you would give a good friend.'
+];
+const tarot=[
+['The Star','Renewal','Hope can be gentle rather than loud. Look for one source of encouragement that feels real to you.'],
+['The Moon','Intuition','Not everything needs an answer today. Notice your feelings, then give them time to settle.'],
+['The Sun','Clarity','A simple joy deserves your attention. Let yourself enjoy progress without demanding perfection.'],
+['The Hermit','Reflection','A little quiet may help you hear your own priorities more clearly.'],
+['The Magician','Possibility','Begin with what is already in your hands. A modest action can turn an idea into a practice.'],
+['Strength','Patience','Gentle persistence may serve you better than force. Choose a kind and steady response.'],
+['Temperance','Balance','Try combining two good things in a calmer rhythm. You do not have to rush.'],
+['The Empress','Nurture','Give attention to what you want to grow, including your own well-being.'],
+['Justice','Perspective','Before deciding, consider the facts and the feelings involved. Fairness starts with care.'],
+['The World','Completion','Recognize how far you have come. Finishing one chapter creates room for another.'],
+['The Fool','Beginnings','A fresh path can start with curiosity. Take a sensible first step and learn as you go.'],
+['The High Priestess','Inner Wisdom','There may be value in observing before speaking. Trust yourself to reflect thoughtfully.']
+];
+const today=new Date();const dayKey=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+const container=document.getElementById('signs');signs.forEach(([symbol,name],i)=>{const b=document.createElement('button');b.className='sign';b.innerHTML=`<span aria-hidden="true">${symbol}</span>${name}`;b.addEventListener('click',()=>{const message=messages[hash(dayKey+'-zodiac-'+i)%messages.length];const box=document.getElementById('horoscope-result');box.innerHTML=`<h3>${symbol} ${name}</h3><p>${message}</p><small>Reading for ${today.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</small>`;box.classList.add('show')});container.appendChild(b)});
+document.querySelectorAll('[data-card]').forEach(button=>button.addEventListener('click',()=>{const n=Number(button.dataset.card);const card=tarot[hash(dayKey+'-tarot-'+n)%tarot.length];const box=document.getElementById('tarot-result');box.innerHTML=`<h3>${card[0]}</h3><p><strong>${card[1]}</strong></p><p>${card[2]}</p><small>Your card for today</small>`;box.classList.add('show')}));document.getElementById('year').textContent=today.getFullYear();
+</script>
+</body></html>
