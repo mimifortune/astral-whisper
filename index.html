@@ -102,4 +102,23 @@ function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i)
 const container=document.getElementById('signs');signs.forEach(([symbol,name],i)=>{const b=document.createElement('button');b.className='sign';b.innerHTML=`<span aria-hidden="true">${symbol}</span>${name}`;b.addEventListener('click',()=>{const message=messages[hash(dayKey+'-zodiac-'+i)%messages.length];const box=document.getElementById('horoscope-result');box.innerHTML=`<h3>${symbol} ${name}</h3><p>${message}</p><small>Reading for ${today.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</small>`;box.classList.add('show')});container.appendChild(b)});
 document.querySelectorAll('[data-card]').forEach(button=>button.addEventListener('click',()=>{const n=Number(button.dataset.card);const card=tarot[hash(dayKey+'-tarot-'+n)%tarot.length];const box=document.getElementById('tarot-result');box.innerHTML=`<h3>${card[0]}</h3><p><strong>${card[1]}</strong></p><p>${card[2]}</p><small>Your card for today</small>`;box.classList.add('show')}));document.getElementById('year').textContent=today.getFullYear();
 </script>
+
+<section id="contact" style="max-width:600px;margin:40px auto;padding:24px;">
+  <h2>Contact Us</h2>
+  <p>Have a question or suggestion? We'd love to hear from you.</p>
+
+  <form action="https://formsubmit.co/myxmedia2026-fortune@yahoo.co.jp" method="POST">
+    <label for="contact-name">Name</label>
+    <input id="contact-name" type="text" name="name" required>
+
+    <label for="contact-email">Email</label>
+    <input id="contact-email" type="email" name="email" required>
+
+    <label for="contact-message">Message</label>
+    <textarea id="contact-message" name="message" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
 </body></html>
