@@ -23,6 +23,18 @@ p{margin:12px 0 18px}
 a{color:#e4c482}
 footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1;font-size:.9rem}
 @media(max-width:600px){h1{font-size:1.8rem}main{padding:22px 17px}}
+
+/* Cookie consent banner (Astral Whisper) */
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:999;background:#14213a;border-top:2px solid #d9b875;color:#f6edd9;padding:16px 20px;display:none;box-shadow:0 -8px 30px #0009}
+.cookie-banner.show{display:block}
+.cookie-banner p{margin:0 0 10px;line-height:1.6;font-size:.95rem}
+.cookie-banner a{color:#d9b875}
+.cookie-banner .cookie-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-banner button{font-family:inherit;cursor:pointer;border-radius:24px;padding:9px 22px;font-size:.95rem}
+.cookie-accept{background:#d9b875;color:#10182b;border:1px solid #d9b875}
+.cookie-decline{background:transparent;color:#f6edd9;border:1px solid #d9b875}
+.reading .luck{color:#d9b875}
+.dateline{font-size:.85rem;color:#c9b994}
 </style>
 </head>
 <body>
@@ -36,6 +48,7 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 <a href="index.html">Home</a>
 <a href="articles/index.html">Astrology & Tarot Guides</a>
 <a href="privacy-policy.html">Privacy Policy</a>
+<a href="contact.html">Contact</a>
 </nav>
 
 <main>
@@ -90,6 +103,20 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 
 <p><a href="articles/index.html">Browse our Astrology & Tarot Guides</a></p>
 
+<h2>Who Runs Astral Whisper</h2>
+
+<p>Astral Whisper is run by one person, as a small independent website. There is no company, editorial team, or staff behind it.</p>
+
+<p>The operator has no formal qualifications in astrology, tarot, psychology, or any related field, and does not present the content here as professional advice. The articles and readings are written from personal interest in symbolic traditions, and are meant to be enjoyed as entertainment and reflection.</p>
+
+<p>Questions, corrections, and suggestions are welcome.</p>
+
+<h2>Contact</h2>
+
+<p>You can reach the operator by email at <a href="mailto:myxmedia2026-contact@yahoo.co.jp">myxmedia2026-contact@yahoo.co.jp</a>, or through the <a href="contact.html">contact page</a>. Please note that replies are not guaranteed, and no personal information you send will be used for any purpose other than answering your message.</p>
+
+<p><small>Last updated: December 7, 2026</small></p>
+
 <h2>A Note to Our Readers</h2>
 
 <p>All astrology, tarot, and horoscope content on Astral Whisper is intended for entertainment, cultural interest, and personal reflection.</p>
@@ -103,8 +130,17 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 
 <footer>
 <p>© 2026 Astral Whisper</p>
-<p><a href="index.html">Home</a> | <a href="privacy-policy.html">Privacy Policy</a></p>
+<p><a href="index.html">Home</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="contact.html">Contact</a></p>
 </footer>
 
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+<p>We use cookies and browser storage to remember your preferences and, where advertising is shown, to deliver ads. You can accept or decline &mdash; the site still works either way. See our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+<div class="cookie-buttons"><button type="button" class="cookie-accept" id="cookie-accept">Accept</button><button type="button" class="cookie-decline" id="cookie-decline">Decline</button></div>
+</div>
+
+<script>
+(function(){var KEY='astral-cookie-consent';var banner=document.getElementById('cookie-banner');if(!banner)return;try{if(localStorage.getItem(KEY))return;}catch(e){return;}banner.classList.add('show');function choose(v){try{localStorage.setItem(KEY,v);}catch(e){}banner.classList.remove('show');}document.getElementById('cookie-accept').addEventListener('click',function(){choose('accepted');});document.getElementById('cookie-decline').addEventListener('click',function(){choose('declined');});})();
+</script>
 </body>
 </html>

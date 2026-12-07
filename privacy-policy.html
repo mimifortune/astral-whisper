@@ -23,6 +23,18 @@ a{color:#e4c482}
 .panel{background:#192640;border:1px solid #655637;border-radius:12px;padding:20px 24px;margin:20px 0}
 footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1;font-size:.9rem}
 @media(max-width:600px){h1{font-size:1.8rem}main{padding:22px 17px}}
+
+/* Cookie consent banner (Astral Whisper) */
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:999;background:#14213a;border-top:2px solid #d9b875;color:#f6edd9;padding:16px 20px;display:none;box-shadow:0 -8px 30px #0009}
+.cookie-banner.show{display:block}
+.cookie-banner p{margin:0 0 10px;line-height:1.6;font-size:.95rem}
+.cookie-banner a{color:#d9b875}
+.cookie-banner .cookie-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-banner button{font-family:inherit;cursor:pointer;border-radius:24px;padding:9px 22px;font-size:.95rem}
+.cookie-accept{background:#d9b875;color:#10182b;border:1px solid #d9b875}
+.cookie-decline{background:transparent;color:#f6edd9;border:1px solid #d9b875}
+.reading .luck{color:#d9b875}
+.dateline{font-size:.85rem;color:#c9b994}
 </style>
 </head>
 <body>
@@ -35,6 +47,7 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 <nav>
 <a href="index.html">Home</a>
 <a href="articles/index.html">Astrology & Tarot Guides</a>
+<a href="contact.html">Contact</a>
 </nav>
 
 <main>
@@ -43,7 +56,7 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 <p class="meta">PRIVACY & TRANSPARENCY</p>
 <h1>Privacy Policy</h1>
 
-<p><strong>Last updated:</strong> December 2, 2026</p>
+<p><strong>Last updated:</strong> December 7, 2026</p>
 
 <p>Welcome to Astral Whisper. We respect the privacy of our visitors and believe in providing clear information about how this website operates.</p>
 
@@ -79,12 +92,14 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 
 <p>You can manage cookies and certain stored website data through your browser settings. Disabling storage may affect some website functions.</p>
 
+<p>When you first visit Astral Whisper, a cookie consent banner lets you accept or decline cookies. Your choice is stored in your browser (local storage) so the banner does not appear again on later visits, and you can change it by clearing your browser's stored data for this site.</p>
+
 <h2>5. Google AdSense and Advertising</h2>
 
 <div class="panel">
-<p>Astral Whisper may introduce advertising through Google AdSense in the future.</p>
+<p>Astral Whisper displays advertising through Google AdSense.</p>
 
-<p>If Google advertising is enabled, Google and its advertising partners may use cookies or similar technologies to deliver advertisements, measure performance, and, where permitted, personalize advertising.</p>
+<p>Google and its advertising partners may use cookies or similar technologies to deliver advertisements, measure performance, and, where permitted, personalize advertising.</p>
 
 <p>Google's use of advertising cookies enables it and its partners to serve ads based on visits to this and other websites, subject to applicable settings and consent requirements.</p>
 
@@ -97,7 +112,7 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 <p><a href="https://myadcenter.google.com/">Google My Ad Center</a></p>
 </div>
 
-<p>If advertising is introduced, this policy and any required consent mechanisms will be reviewed and updated to reflect the services actually in use.</p>
+<p>Advertising is currently in use on this website. If the advertising services change, this policy and the consent mechanisms on the site will be reviewed and updated to reflect the services actually in use.</p>
 
 <h2>6. Analytics and Third-Party Services</h2>
 
@@ -145,9 +160,7 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 
 <h2>12. Contact</h2>
 
-<p>If you have questions about this Privacy Policy or how the website handles information, please use the contact information or contact page provided on Astral Whisper.</p>
-
-<p>We intend to make an accessible contact method available to visitors.</p>
+<p>If you have questions about this Privacy Policy or how the website handles information, please email <a href="mailto:myxmedia2026-contact@yahoo.co.jp">myxmedia2026-contact@yahoo.co.jp</a> or use the <a href="contact.html">contact page</a>.</p>
 
 <h2>13. Entertainment and Informational Disclaimer</h2>
 
@@ -160,8 +173,17 @@ footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1
 
 <footer>
 <p>© 2026 Astral Whisper</p>
-<p><a href="index.html">Home</a> | <a href="articles/index.html">Astrology & Tarot Guides</a></p>
+<p><a href="index.html">Home</a> | <a href="articles/index.html">Astrology & Tarot Guides</a> | <a href="contact.html">Contact</a></p>
 </footer>
 
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+<p>We use cookies and browser storage to remember your preferences and, where advertising is shown, to deliver ads. You can accept or decline &mdash; the site still works either way. See our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+<div class="cookie-buttons"><button type="button" class="cookie-accept" id="cookie-accept">Accept</button><button type="button" class="cookie-decline" id="cookie-decline">Decline</button></div>
+</div>
+
+<script>
+(function(){var KEY='astral-cookie-consent';var banner=document.getElementById('cookie-banner');if(!banner)return;try{if(localStorage.getItem(KEY))return;}catch(e){return;}banner.classList.add('show');function choose(v){try{localStorage.setItem(KEY,v);}catch(e){}banner.classList.remove('show');}document.getElementById('cookie-accept').addEventListener('click',function(){choose('accepted');});document.getElementById('cookie-decline').addEventListener('click',function(){choose('declined');});})();
+</script>
 </body>
 </html>

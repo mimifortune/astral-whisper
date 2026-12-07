@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact Astral Whisper with a question, correction, or suggestion about astrology, tarot, and daily reflection.">
+<title>Contact Us | Astral Whisper</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10182b;color:#f3ead8;font-family:Georgia,serif;line-height:1.85}
+header{text-align:center;padding:48px 20px;background:linear-gradient(#1c2945,#10182b)}
+.brand{font-size:1.8rem;color:#e4c482;text-decoration:none}
+.tagline{color:#c8b993;font-size:.9rem}
+nav{text-align:center;padding:15px;border-bottom:1px solid #625437}
+nav a{color:#e4c482;margin:0 12px}
+main{max-width:820px;margin:auto;padding:28px 22px 65px}
+h1{font-size:2.2rem;color:#e4c482;line-height:1.3}
+h2{color:#e4c482;margin-top:38px}
+p{margin:12px 0 18px}
+.panel{background:#192640;border:1px solid #655637;border-radius:12px;padding:20px 24px;margin:24px 0}
+a{color:#e4c482}
+label{display:block;margin:14px 0 4px}
+input,textarea{width:100%;padding:10px;border:1px solid #655637;border-radius:8px;background:#10182b;color:#f3ead8;font-family:inherit;font-size:1rem}
+textarea{min-height:140px}
+button{margin-top:18px;background:#d9b875;color:#10182b;border:1px solid #d9b875;border-radius:24px;padding:10px 28px;font-family:inherit;font-size:1rem;cursor:pointer}
+footer{text-align:center;border-top:1px solid #625437;padding:30px;color:#bcb2a1;font-size:.9rem}
+@media(max-width:600px){h1{font-size:1.8rem}main{padding:22px 17px}}
+
+/* Cookie consent banner (Astral Whisper) */
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:999;background:#14213a;border-top:2px solid #d9b875;color:#f6edd9;padding:16px 20px;display:none;box-shadow:0 -8px 30px #0009}
+.cookie-banner.show{display:block}
+.cookie-banner p{margin:0 0 10px;line-height:1.6;font-size:.95rem}
+.cookie-banner a{color:#d9b875}
+.cookie-banner .cookie-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-banner button{font-family:inherit;cursor:pointer;border-radius:24px;padding:9px 22px;font-size:.95rem}
+.cookie-accept{background:#d9b875;color:#10182b;border:1px solid #d9b875}
+.cookie-decline{background:transparent;color:#f6edd9;border:1px solid #d9b875}
+.reading .luck{color:#d9b875}
+.dateline{font-size:.85rem;color:#c9b994}
+</style>
+</head>
+<body>
+
+<header>
+<a class="brand" href="index.html">&#10022; Astral Whisper &#10022;</a>
+<p class="tagline">Where the Stars Speak to You</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="articles/index.html">Astrology &amp; Tarot Guides</a>
+<a href="about.html">About</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<main>
+<article>
+
+<h1>Contact Us</h1>
+
+<p>Have a question, a correction, or a suggestion about Astral Whisper? We would love to hear from you.</p>
+
+<div class="panel">
+<p><strong>Email:</strong> <a href="mailto:myxmedia2026-contact@yahoo.co.jp">myxmedia2026-contact@yahoo.co.jp</a></p>
+<p>You can write to us directly at the address above, or use the form below. Messages are sent through FormSubmit to the operator's email and are used only to answer your message.</p>
+<p>Please note that replies are not guaranteed, and we cannot provide personal horoscope readings, medical, legal, or financial advice by email.</p>
+</div>
+
+<form action="https://formsubmit.co/myxmedia2026-contact@yahoo.co.jp" method="POST">
+<label for="contact-name">Name</label>
+<input id="contact-name" type="text" name="name" required>
+<label for="contact-email">Email</label>
+<input id="contact-email" type="email" name="email" required>
+<label for="contact-message">Message</label>
+<textarea id="contact-message" name="message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<p><small>Last updated: December 7, 2026</small></p>
+
+</article>
+</main>
+
+<footer>
+<p>&copy; 2026 Astral Whisper</p>
+<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="privacy-policy.html">Privacy Policy</a></p>
+</footer>
+
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+<p>We use cookies and browser storage to remember your preferences and, where advertising is shown, to deliver ads. You can accept or decline &mdash; the site still works either way. See our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+<div class="cookie-buttons"><button type="button" class="cookie-accept" id="cookie-accept">Accept</button><button type="button" class="cookie-decline" id="cookie-decline">Decline</button></div>
+</div>
+
+<script>
+(function(){var KEY='astral-cookie-consent';var banner=document.getElementById('cookie-banner');if(!banner)return;try{if(localStorage.getItem(KEY))return;}catch(e){return;}banner.classList.add('show');function choose(v){try{localStorage.setItem(KEY,v);}catch(e){}banner.classList.remove('show');}document.getElementById('cookie-accept').addEventListener('click',function(){choose('accepted');});document.getElementById('cookie-decline').addEventListener('click',function(){choose('declined');});})();
+</script>
+</body>
+</html>
