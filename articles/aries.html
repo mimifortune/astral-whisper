@@ -2,173 +2,260 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover Aries personality traits, love, career, compatibility and thoughtful astrology guidance at Astral Whisper.">
-  <title>Aries Zodiac Sign: Personality, Love & Career | Astral Whisper</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #10182b;
-      color: #f3ead8;
-      font-family: Georgia, serif;
-      line-height: 1.8;
-    }
-    header, footer { text-align: center; padding: 32px 20px; }
-    header { background: #17233e; }
-    h1, h2 { color: #e3c17c; }
-    h1 { font-size: 2rem; }
-    main { max-width: 800px; margin: auto; padding: 24px; }
-    section { margin: 38px 0; }
-    a { color: #e3c17c; }
-    .subtitle { color: #d8c5a3; }
-    .note {
-      border-left: 3px solid #cba965;
-      padding: 12px 18px;
-      background: #17233e;
-    }
-    footer { border-top: 1px solid #594b38; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover Aries personality traits, love, career, compatibility and thoughtful astrology guidance at Astral Whisper.">
+<title>Aries Zodiac Sign: Personality, Love & Career | Astral Whisper</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ color:#f6ebd6;
+ background:#080f24;
+ font-family:Georgia,serif;
+ line-height:1.85;
+}
+body::before{
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 10% 15%,#fff 98%,transparent),
+ radial-gradient(2px 2px at 75% 20%,#ffe0a0 98%,transparent),
+ radial-gradient(1px 1px at 35% 65%,#fff 98%,transparent),
+ radial-gradient(2px 2px at 85% 75%,#fff 98%,transparent),
+ radial-gradient(1px 1px at 55% 35%,#f5c778 98%,transparent);
+ background-size:170px 190px,230px 250px,110px 130px,290px 210px,140px 180px;
+ opacity:.75;
+}
+a{color:#f2ce86}
+header{
+ position:relative;
+ text-align:center;
+ padding:40px 20px 65px;
+ overflow:hidden;
+ background:
+ radial-gradient(ellipse at 50% 95%,#384779 0%,transparent 65%),
+ linear-gradient(160deg,#080f24,#172449 65%,#10162d);
+ border-bottom:1px solid #a78349;
+}
+.brand{
+ font-size:1.15rem;
+ letter-spacing:3px;
+ text-decoration:none;
+ color:#f7d99b;
+}
+.stars{
+ font-size:1.7rem;
+ color:#ffe6aa;
+ text-shadow:0 0 15px #ffcf74;
+ animation:glow 3s ease-in-out infinite alternate;
+}
+@keyframes glow{
+ from{opacity:.5;text-shadow:0 0 6px #dca85a}
+ to{opacity:1;text-shadow:0 0 25px #ffe6aa}
+}
+.zodiac-art{
+ width:min(280px,75vw);
+ height:280px;
+ margin:20px auto;
+ border:2px solid #d9ad66;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ position:relative;
+ background:
+ radial-gradient(circle,#34416c 0%,#172340 55%,#091126 100%);
+ box-shadow:0 0 28px #d5a34a66,inset 0 0 32px #e4bc7060;
+}
+.zodiac-art::before{
+ content:"✦  ✧  ✦  ✧  ✦";
+ position:absolute;
+ top:18px;
+ color:#ffe4aa;
+ letter-spacing:12px;
+}
+.zodiac-art::after{
+ content:"✧  ✦  ✧  ✦";
+ position:absolute;
+ bottom:18px;
+ color:#ffe4aa;
+ letter-spacing:12px;
+}
+.aries-symbol{
+ font-family:Georgia,serif;
+ font-size:9rem;
+ line-height:1;
+ color:#f9dfa5;
+ text-shadow:0 0 15px #e8b862,0 0 40px #b9803d;
+}
+h1{
+ font-size:clamp(2rem,6vw,3.5rem);
+ color:#ffe0a2;
+ margin:12px 0 0;
+ text-shadow:0 0 18px #b98a5066;
+}
+.subtitle{font-size:1.2rem;color:#e9c78c}
+.gold-line{
+ width:min(440px,85%);
+ height:1px;
+ margin:25px auto;
+ background:linear-gradient(90deg,transparent,#e7be76,transparent);
+}
+main{
+ position:relative;
+ max-width:850px;
+ padding:30px 22px 65px;
+ margin:auto;
+}
+.details{
+ text-align:center;
+ color:#f5d598;
+ font-size:1.05rem;
+}
+section{
+ margin:35px 0;
+ padding:25px 27px;
+ border:1px solid #826c4a70;
+ border-radius:14px;
+ background:linear-gradient(135deg,#17213cdd,#0c1530dd);
+ box-shadow:0 8px 30px #0004;
+}
+h2{
+ margin:0 0 15px;
+ font-size:clamp(1.3rem,4vw,1.8rem);
+ color:#f5d18b;
+}
+h2::before{
+ content:"✦ ";
+ color:#f8dca3;
+ text-shadow:0 0 12px #f4c46c;
+}
+p{margin:12px 0}
+.decoration{
+ text-align:center;
+ font-size:2rem;
+ color:#f7d79b;
+ letter-spacing:15px;
+ text-shadow:0 0 18px #f6c36a;
+}
+.note{
+ border:1px solid #d3a35f;
+ border-radius:12px;
+ padding:25px;
+ text-align:center;
+ font-style:italic;
+ background:radial-gradient(ellipse,#293453,#111a33);
+ box-shadow:0 0 22px #d2a45a44;
+}
+.return-link{
+ display:inline-block;
+ border:1px solid #e1b66c;
+ border-radius:30px;
+ padding:12px 24px;
+ text-decoration:none;
+ background:#15213d;
+ color:#ffe0a2;
+}
+.return-link:hover{background:#293b60}
+.center{text-align:center}
+small{color:#d6cbb7}
+footer{
+ position:relative;
+ text-align:center;
+ padding:30px;
+ border-top:1px solid #947345;
+ background:#0a1126;
+}
+@media(max-width:600px){
+ section{padding:20px 17px}
+ .zodiac-art{height:240px;width:240px}
+ .aries-symbol{font-size:7rem}
+ .details{font-size:.9rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .stars{animation:none}
+}
+</style>
 </head>
 <body>
-  <header>
-    <p><a href="../index.html">✦ Astral Whisper ✦</a></p>
-    <h1>Aries Zodiac Sign</h1>
-    <p class="subtitle">The Courage to Begin Again</p>
-  </header>
 
-  <main>
-    <p>March 21 – April 19 | Fire Sign | Ruled by Mars</p>
+<header>
+ <a class="brand" href="../index.html">✦ Astral Whisper ✦</a>
+ <div class="stars">✧ ✦ ✧ ✦ ✧</div>
+ <div class="zodiac-art" aria-label="Golden Aries zodiac symbol">
+  <span class="aries-symbol">♈</span>
+ </div>
+ <h1>Aries Zodiac Sign</h1>
+ <p class="subtitle">The Courage to Begin Again</p>
+ <div class="gold-line"></div>
+ <p>✧ Discover the Fire Within ✧</p>
+</header>
 
-    <section>
-      <h2>The Spirit of Aries</h2>
-      <p>
-        Aries is the first sign of the zodiac, traditionally
-        associated with beginnings, courage, independence,
-        and the willingness to take action.
-      </p>
-      <p>
-        Imagine standing before a closed door. While others
-        might wait for certainty, Aries is the part of us
-        that reaches for the handle and discovers what lies
-        beyond it.
-      </p>
-      <p>
-        This pioneering spirit can inspire change, but it
-        also has a quieter lesson: not every door needs
-        to be opened immediately.
-      </p>
-    </section>
+<main>
+ <p class="details">March 21 – April 19 | Fire Sign | Ruled by Mars</p>
+ <div class="decoration">✦ ✧ ✦</div>
 
-    <section>
-      <h2>Aries Personality Traits</h2>
-      <p>
-        In traditional astrology, Aries is often described
-        as energetic, direct, enthusiastic, and adventurous.
-        Aries energy enjoys new challenges and feels most
-        alive when pursuing something meaningful.
-      </p>
-      <p>
-        Its strengths include initiative, honesty, and
-        resilience. Its challenges may include impatience,
-        impulsive decisions, or difficulty slowing down.
-      </p>
-      <p>
-        The deeper lesson of Aries is to balance bravery
-        with patience. Real courage sometimes means
-        continuing steadily rather than rushing ahead.
-      </p>
-    </section>
+ <section>
+  <h2>The Spirit of Aries</h2>
+  <p>Aries is the first sign of the zodiac, traditionally associated with beginnings, courage, independence, and the willingness to take action.</p>
+  <p>Imagine standing before a closed door. While others might wait for certainty, Aries is the part of us that reaches for the handle and discovers what lies beyond it.</p>
+  <p>This pioneering spirit can inspire change, but it also has a quieter lesson: not every door needs to be opened immediately.</p>
+ </section>
 
-    <section>
-      <h2>Aries in Love and Relationships</h2>
-      <p>
-        Aries is traditionally associated with passionate,
-        spontaneous expressions of affection. Excitement,
-        honesty, and shared adventures may feel especially
-        meaningful to people who identify with this sign.
-      </p>
-      <p>
-        Yet lasting relationships need more than excitement.
-        Listening without immediately responding, respecting
-        another person's pace, and allowing vulnerability
-        can create a deeper connection.
-      </p>
-      <p>
-        Reflection prompt: Are you making space for both
-        your own needs and the feelings of someone you love?
-      </p>
-    </section>
+ <section>
+  <h2>Aries Personality Traits</h2>
+  <p>In traditional astrology, Aries is often described as energetic, direct, enthusiastic, and adventurous. Aries energy enjoys new challenges and feels most alive when pursuing something meaningful.</p>
+  <p>Its strengths include initiative, honesty, and resilience. Its challenges may include impatience, impulsive decisions, or difficulty slowing down.</p>
+  <p>The deeper lesson of Aries is to balance bravery with patience. Real courage sometimes means continuing steadily rather than rushing ahead.</p>
+ </section>
 
-    <section>
-      <h2>Aries Career and Creativity</h2>
-      <p>
-        Aries symbolism often connects with entrepreneurship,
-        leadership, creativity, and independent projects.
-        It celebrates the person who is willing to begin
-        before every detail is perfectly understood.
-      </p>
-      <p>
-        But inspiration alone cannot complete a project.
-        Breaking an ambitious goal into manageable steps
-        can help turn an exciting idea into something real.
-      </p>
-      <p>
-        A useful exercise: Choose one project and identify
-        a small action you can complete today.
-      </p>
-    </section>
+ <section>
+  <h2>Aries in Love and Relationships</h2>
+  <p>Aries is traditionally associated with passionate, spontaneous expressions of affection. Excitement, honesty, and shared adventures may feel especially meaningful to people who identify with this sign.</p>
+  <p>Yet lasting relationships need more than excitement. Listening without immediately responding, respecting another person's pace, and allowing vulnerability can create a deeper connection.</p>
+  <p>Reflection prompt: Are you making space for both your own needs and the feelings of someone you love?</p>
+ </section>
 
-    <section>
-      <h2>Aries Compatibility</h2>
-      <p>
-        Traditional zodiac compatibility often connects
-        Aries with fellow fire signs Leo and Sagittarius,
-        as well as air signs Gemini and Aquarius.
-      </p>
-      <p>
-        However, astrology cannot determine whether two
-        people will have a successful relationship.
-        Communication, trust, kindness, and shared values
-        matter far more than zodiac signs alone.
-      </p>
-    </section>
+ <section>
+  <h2>Aries Career and Creativity</h2>
+  <p>Aries symbolism often connects with entrepreneurship, leadership, creativity, and independent projects. It celebrates the person who is willing to begin before every detail is perfectly understood.</p>
+  <p>But inspiration alone cannot complete a project. Breaking an ambitious goal into manageable steps can help turn an exciting idea into something real.</p>
+  <p>A useful exercise: Choose one project and identify a small action you can complete today.</p>
+ </section>
 
-    <section>
-      <h2>A Gentle Message for Aries</h2>
-      <div class="note">
-        <p>
-          You do not have to prove your courage by moving
-          faster than everyone else. Sometimes the bravest
-          thing you can do is pause, choose your direction,
-          and take one thoughtful step.
-        </p>
-      </div>
-    </section>
+ <section>
+  <h2>Aries Compatibility</h2>
+  <p>Traditional zodiac compatibility often connects Aries with fellow fire signs Leo and Sagittarius, as well as air signs Gemini and Aquarius.</p>
+  <p>However, astrology cannot determine whether two people will have a successful relationship. Communication, trust, kindness, and shared values matter far more than zodiac signs alone.</p>
+ </section>
 
-    <section>
-      <h2>Explore More at Astral Whisper</h2>
-      <p>
-        Discover our daily zodiac readings, tarot
-        reflections, and astrology articles.
-      </p>
-      <p><a href="../index.html">Return to Daily Horoscope & Tarot</a></p>
-    </section>
+ <div class="decoration">☾ ✦ ☽</div>
 
-    <section>
-      <p><small>
-        Disclaimer: Astrology is presented for entertainment
-        and personal reflection. It is not a scientific
-        method for predicting events or determining
-        personality.
-      </small></p>
-    </section>
-  </main>
+ <section>
+  <h2>A Gentle Message for Aries</h2>
+  <div class="note">
+   <p>You do not have to prove your courage by moving faster than everyone else. Sometimes the bravest thing you can do is pause, choose your direction, and take one thoughtful step.</p>
+  </div>
+ </section>
 
-  <footer>
-    <p>© Astral Whisper</p>
-    <p><a href="../index.html">Home</a></p>
-  </footer>
+ <section class="center">
+  <h2>Explore More at Astral Whisper</h2>
+  <p>Discover our daily zodiac readings, tarot reflections, and astrology articles.</p>
+  <p><a class="return-link" href="../index.html">Return to Daily Horoscope & Tarot</a></p>
+ </section>
+
+ <p><small>Disclaimer: Astrology is presented for entertainment and personal reflection. It is not a scientific method for predicting events or determining personality.</small></p>
+</main>
+
+<footer>
+ <div class="stars">✧ ✦ ✧</div>
+ <p>© Astral Whisper</p>
+ <a href="../index.html">Home</a>
+</footer>
+
 </body>
 </html>
